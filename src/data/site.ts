@@ -1,0 +1,159 @@
+import type { Exhibition, Method } from "./types";
+
+export const site = {
+  name: "Wangui Arts",
+  artist: "Mary Wangui Mayne",
+  role: "Fine artist and artivist",
+  headline: "Identity, memory, threads that hold us",
+  sub: "The threads that hold us, the stories we carry",
+  tagline: "African Soul · Original Art · Timeless Stories",
+  lede: "Contemporary artworks inspired by African identity, heritage and culture.",
+  moreWorkUrl: "https://claude.ai/artifact/CfzfY3HWkAfCWQd3VHZiVr",
+  contact: {
+    email: "wanguiarts@gmail.com",
+    phone: "+44 7904 808998",
+    phoneHref: "tel:+447904808998",
+    instagram: "@wanguiarts",
+    instagramUrl: "https://www.instagram.com/wanguiarts/",
+  },
+};
+
+/** One paragraph for the homepage. */
+export const bioShort =
+  "Mary Wangui Mayne is a Kenyan-born, UK-based fine artist and artivist whose multidisciplinary practice uses art to promote social change, dialogue and empowerment. Working across drawing, painting, sculpture, photography, printmaking and her signature Uzi string art, she explores identity, cultural memory, heritage and belonging, amplifying voices that are too often unheard.";
+
+/** Full biography for /about. */
+export const bioFull = [
+  "Mary Wangui Mayne is a Kenyan-born, UK-based fine artist and artivist whose multidisciplinary practice uses art to promote social change, dialogue and empowerment. Her work explores African identity, migration, belonging, racial justice, cultural memory and inequality, amplifying underrepresented voices and challenging dominant narratives.",
+  "Working across drawing, painting, sculpture, photography, printmaking and her signature Uzi string-art mixed-media practice, Mary explores personal and collective histories, connecting heritage, displacement, resilience and cultural pride.",
+  "Her fifteen years of experience in community and housing support inform her empathetic, ethical and socially engaged approach. She values collaboration, inclusion and creating respectful spaces for dialogue around complex social and cultural issues.",
+  "Mary has exhibited at the NWSLC Hinckley campus, Nuneaton Museum & Art Gallery, Hinckley Open Exhibition Nuneaton Festival of Arts, Leeds University & Bridge Street Community Church in Leeds for the Racial Justice Network event ‘Psychic Tombs’, receiving recognition for her work. As an independent artivist, she is committed to developing creative projects that honour overlooked histories, celebrate African cultural heritage, challenge racial injustice and inspire reflection, connection and positive social change.",
+];
+
+export const disciplines = [
+  "Uzi string art",
+  "Drawing",
+  "Painting",
+  "Printmaking",
+  "Portraiture",
+  "Sculpture",
+  "Photography",
+  "Installation",
+];
+
+export const methods: Method[] = [
+  {
+    id: "uzi",
+    title: "Uzi (string) art",
+    label: "Uzi",
+    description:
+      "Art made with string and thread, wound, stretched and knotted into pattern, line and form. The string does the drawing.",
+    bg: "var(--red)",
+    fg: "var(--sand)",
+    heading: "var(--gold)",
+    pattern: "zig",
+    featured: [4, 1, 9, 10],
+  },
+  {
+    id: "printmaking",
+    title: "Printmaking",
+    label: "Print",
+    description:
+      "Carved and inked blocks and plates, pressed by hand. Each print is part of a series and every impression is slightly different.",
+    bg: "var(--gold)",
+    fg: "var(--ink)",
+    heading: "var(--ink)",
+    pattern: "tri",
+    featured: [0, 2, 9, 3],
+  },
+  {
+    id: "installations",
+    title: "Multimedia installations",
+    label: "Install",
+    description:
+      "Works that fill a space, combining portraits with earth, wood, textiles and thread, made to be walked around and looked into. Honouring ‘Mau Mau’ Heroes is a tribute to the freedom fighters, among them her own grandfathers.",
+    bg: "var(--umber)",
+    fg: "var(--sand)",
+    heading: "var(--gold)",
+    pattern: "adire",
+    featured: [0],
+    shownAt: "Shown at MUUNGANO: Unity in Creativity, The Atkins Gallery, 15 to 26 June 2026.",
+  },
+  {
+    id: "painting",
+    title: "Painting",
+    label: "Paint",
+    description:
+      "Painted figures, dancers, landscapes and spray paint portraits, from stark black and white silhouettes to bold colour.",
+    bg: "var(--sand)",
+    fg: "var(--ink)",
+    heading: "var(--red)",
+    pattern: "mud",
+    featured: [9, 6, 0, 11],
+  },
+  {
+    id: "portraiture",
+    title: "Portraiture",
+    label: "Portrait",
+    description:
+      "Faces and figures in graphite, charcoal, coloured pencil and mixed media on plaster and fabric, made to capture character as well as likeness.",
+    bg: "var(--orange)",
+    fg: "var(--ink)",
+    heading: "var(--ink)",
+    pattern: "dots",
+    featured: [3, 6, 11, 13],
+  },
+  {
+    id: "misc",
+    title: "Miscellaneous artworks",
+    label: "Misc",
+    description:
+      "Pieces that don’t sit neatly elsewhere: a book cover design, mixed media experiments and illustrated scenes.",
+    bg: "var(--clay)",
+    fg: "var(--sand)",
+    heading: "var(--gold)",
+    pattern: "kente",
+    featured: [2, 4, 6],
+  },
+];
+
+export const exhibitions: Exhibition[] = [
+  { status: "Current", title: "[Current exhibition]", venue: "[Venue, city]", dates: "[DATES]" },
+  { status: "Upcoming", title: "[Upcoming exhibition]", venue: "[Venue, city]", dates: "[DATES]" },
+  {
+    status: "Past",
+    title: "MUUNGANO: Unity in Creativity",
+    venue: "BA (Hons) Creative Practice Level Six exhibition, The Atkins Gallery",
+    dates: "15 to 26 June 2026",
+  },
+  {
+    status: "Past",
+    title: "In Between Shores",
+    venue: "Shown at Psychic Tombs, Racial Justice Network, Leeds University and Bridge Street Community Church, Leeds",
+    dates: "2026",
+  },
+  {
+    status: "Past",
+    title: "Hinckley Open Exhibition, Nuneaton Festival of Arts",
+    venue: "Hinckley and Nuneaton",
+    dates: "2026",
+  },
+  { status: "Past", title: "Nuneaton Museum & Art Gallery", venue: "Nuneaton", dates: "2026" },
+  { status: "Past", title: "NWSLC Hinckley campus", venue: "Hinckley", dates: "2026" },
+];
+
+/** Artist statement for the Mau Mau installation, shown on /work/installations. */
+export const installationStatement = {
+  title: "Honouring ‘Mau Mau’ Heroes",
+  shownAt:
+    "Shown at MUUNGANO: Unity in Creativity, the 2026 BA (Hons) Creative Practice Level Six exhibition, The Atkins Gallery, 15 to 26 June 2026.",
+  video: "/media/honouring-mau-mau-heroes.mp4",
+  paragraphs: [
+    "This project honours the Mau Mau Freedom Fighters, members of the Kenya Land and Freedom Army (KLFA), who resisted British colonial rule in Kenya between 1952 and 1963. The movement emerged in response to land theft, forced labour, racial segregation, taxation, political exclusion, cultural suppression, and the denial of African self-determination. Branded as “terrorists” by the colonial administration, the Mau Mau fought for land, freedom, dignity, and justice, living in the forests for 11 years.",
+    "This history is deeply personal. My paternal grandfather was a Mau Mau oath giver who spent four years in a detention camp, while my maternal grandfather was forced into hiding for resisting colonial injustice. Their experiences reflect the suffering endured by countless Kikuyu families.",
+    "The faces within this installation include known freedom fighters, among them my grandfathers, but they also represent the many unnamed, missing, and forgotten men, women, and children who supported the struggle. Despite their sacrifices, many veterans died in poverty, ignored and punished by the post-independence British loyalist state, set up by the ‘exiting’ British empire.",
+    "The materials used are symbolic of Mau Mau demands. Red earth represents stolen ancestral land; Kenyan flag colours signify independence, self-governance, and political rights; charcoal, burlap, wood, and dreadlocks symbolize labour, resilience, resistance, and economic exploitation; while wood and ceremonial references honour my Kikuyu culture and traditions. I used distressed surfaces, reclaimed textiles, and layered imagery to reflect cultural loss, survival, and the recovery of suppressed histories.",
+    "This project was created as an educational tool because colonial history remains largely absent from UK school curricula. This absence contributes to historical misunderstanding, racial stereotyping, and the minimization of colonial violence. By encouraging dialogue and critical reflection, the work seeks to challenge dominant narratives and promote a fuller understanding of the human cost of empire.",
+    "Above all, this project stands as a tribute to all Mau Mau freedom fighters, known and unknown. Their courage, sacrifice, and determination secured Kenya’s independence and continue to inspire struggles for justice, dignity, and collective freedom today.",
+  ],
+};
