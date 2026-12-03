@@ -133,6 +133,7 @@ export const exhibitions: Exhibition[] = [
     venue: "Racial Justice Network, Leeds University and Bridge Community Centre, Leeds",
     dates: "October 2026",
   },
+  { status: "Past", title: "Final Major Project Exhibition: Muungano", venue: "NWSLC", dates: "June 2026" },
   { status: "Past", title: "Hinckley Open: The Art of Music", venue: "The Atkins Gallery", dates: "July 2025" },
   { status: "Past", title: "HND End of Year Exhibition", venue: "NWSLC L2 Exhibition Spaces", dates: "July 2025" },
   {
