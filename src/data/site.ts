@@ -134,7 +134,7 @@ export const exhibitions: Exhibition[] = [
     dates: "October 2026",
   },
   { status: "Past", title: "Hinckley Open: The Art of Music", venue: "The Atkins Gallery", dates: "July 2025" },
-  { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2025" },
+  { status: "Past", title: "HND End of Year Exhibition", venue: "NWSLC L2 Exhibition Spaces", dates: "July 2025" },
   {
     status: "Past",
     title: "Nuneaton Festival of Arts",
