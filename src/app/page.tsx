@@ -15,7 +15,6 @@ export default function Home() {
           <div className="hero-copy">
             <p className="kicker">{site.name} · Artist</p>
             <h1>{site.headline}</h1>
-            <p className="hero-sub">{site.sub}</p>
             <p className="hero-tag">{site.tagline}</p>
             <p className="hero-lede">{site.lede}</p>
             <div className="hero-actions">
