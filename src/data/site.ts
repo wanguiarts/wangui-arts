@@ -129,28 +129,28 @@ export const methods: Method[] = [
     featured: [2, 8, 12, 5],
   },
   {
-    id: "misc",
-    title: "Miscellaneous artworks",
-    label: "Misc",
-    description:
-      "Pieces that don’t sit neatly elsewhere: a book cover design, mixed media experiments and illustrated scenes.",
-    bg: "var(--cream-2)",
-    fg: "var(--ink)",
-    heading: "var(--clay)",
-    pattern: "kente",
-    featured: [2, 4, 6],
-  },
-  {
     id: "early",
     title: "Early Works 2000–2006",
     label: "Early",
     description:
       "Where the practice began: student works made between 2000 and 2006 while studying at Creative Arts Centre, Nairobi and Kenyatta University, Nairobi.",
-    bg: "var(--cream)",
+    bg: "var(--cream-2)",
     fg: "var(--ink)",
     heading: "var(--clay)",
     pattern: "dots",
     featured: [4, 1, 0, 17],
+  },
+  {
+    id: "misc",
+    title: "Miscellaneous artworks",
+    label: "Misc",
+    description:
+      "Pieces that don’t sit neatly elsewhere: a book cover design, mixed media experiments and illustrated scenes.",
+    bg: "var(--cream)",
+    fg: "var(--ink)",
+    heading: "var(--clay)",
+    pattern: "kente",
+    featured: [2, 4, 6],
   },
 ];
 
