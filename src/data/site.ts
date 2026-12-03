@@ -119,43 +119,43 @@ export const methods: Method[] = [
   },
 ];
 
-/** Listed oldest first. */
+/** Listed newest first. */
 export const exhibitions: Exhibition[] = [
   {
     status: "Past",
-    title: "RAW: Leicester College HNC Photography Exhibition",
-    venue: "Leicester Guildhall, Leicester",
-    dates: "27 May to 3 June 2016",
+    title: "Black at Sussex Conference",
+    venue: "Bramley House, University of Sussex",
+    dates: "October 2026",
   },
-  { status: "Past", title: "Hinckley Open: Platinum Jubilee", venue: "The Atkins Gallery", dates: "June 2022" },
-  { status: "Past", title: "Hinckley Open: What Makes a Home", venue: "The Atkins Gallery", dates: "July 2023" },
-  { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2023" },
-  {
-    status: "Past",
-    title: "Nuneaton Festival of Arts",
-    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
-    dates: "April 2024",
-  },
-  { status: "Past", title: "Hinckley Open: HBBC 50 Years", venue: "The Atkins Gallery", dates: "July 2024" },
-  {
-    status: "Past",
-    title: "Nuneaton Festival of Arts",
-    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
-    dates: "April 2025",
-  },
-  { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2025" },
-  { status: "Past", title: "Hinckley Open: The Art of Music", venue: "The Atkins Gallery", dates: "July 2025" },
   {
     status: "Past",
     title: "Psychic Tombs: In Between Shores",
     venue: "Racial Justice Network, Leeds University and Bridge Community Centre, Leeds",
     dates: "October 2026",
   },
+  { status: "Past", title: "Hinckley Open: The Art of Music", venue: "The Atkins Gallery", dates: "July 2025" },
+  { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2025" },
   {
     status: "Past",
-    title: "Black at Sussex Conference",
-    venue: "Bramley House, University of Sussex",
-    dates: "October 2026",
+    title: "Nuneaton Festival of Arts",
+    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
+    dates: "April 2025",
+  },
+  { status: "Past", title: "Hinckley Open: HBBC 50 Years", venue: "The Atkins Gallery", dates: "July 2024" },
+  {
+    status: "Past",
+    title: "Nuneaton Festival of Arts",
+    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
+    dates: "April 2024",
+  },
+  { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2023" },
+  { status: "Past", title: "Hinckley Open: What Makes a Home", venue: "The Atkins Gallery", dates: "July 2023" },
+  { status: "Past", title: "Hinckley Open: Platinum Jubilee", venue: "The Atkins Gallery", dates: "June 2022" },
+  {
+    status: "Past",
+    title: "RAW: Leicester College HNC Photography Exhibition",
+    venue: "Leicester Guildhall, Leicester",
+    dates: "27 May to 3 June 2016",
   },
 ];
 
