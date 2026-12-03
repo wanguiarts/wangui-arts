@@ -27,6 +27,7 @@ export function Nav() {
           <Link href="/about" onClick={close}>About</Link>
           <Link href="/#methods" onClick={close}>Methods</Link>
           <Link href="/#exhibitions" onClick={close}>Exhibitions</Link>
+          <Link href="/#pricing" onClick={close}>Pricing</Link>
           <span style={{ opacity: 0.4, cursor: "default" }}>
             More work
           </span>

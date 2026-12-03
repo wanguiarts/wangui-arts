@@ -19,7 +19,7 @@ export default function AboutPage() {
         <p className="role">{site.role}</p>
       </div>
       <div className="wrap about-page">
-        <Image className="portrait" src="/media/mary-wangui-mayne.jpg" alt="Portrait of Mary Wangui Mayne, smiling, with long braids and her hand resting under her chin" width={757} height={1010} sizes="(max-width: 820px) 90vw, 360px" priority />
+        <Image className="portrait" src="/media/mary-wangui-mayne.jpg" alt="Portrait of Mary Wangui Mayne, smiling, with long braids and her hand resting under her chin" width={757} height={1010} sizes="(max-width: 820px) 90vw, 300px" priority />
         <div className="prose" style={{ flex: "1 1 480px", minWidth: 0 }}>
           {bioFull.map((p) => (
             <p key={p.slice(0, 24)}>{p}</p>

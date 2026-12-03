@@ -3,10 +3,10 @@ import { Nav } from "@/components/Nav";
 import { Contact } from "@/components/Contact";
 import { site } from "@/data/site";
 // Self-hosted fonts (no request to Google at runtime or build time).
-// Headings: Alfa Slab One, from Wangui's preferred site. Body: Karla.
-// To switch headings to a sans-serif, install e.g. @fontsource/archivo-black,
+// Headings: Abril Fatface. Body: Karla.
+// To switch the headings font, install another @fontsource package,
 // import it here and change --font-head in globals.css.
-import "@fontsource/alfa-slab-one/400.css";
+import "@fontsource/abril-fatface/400.css";
 import "@fontsource/karla/400.css";
 import "@fontsource/karla/400-italic.css";
 import "@fontsource/karla/600.css";

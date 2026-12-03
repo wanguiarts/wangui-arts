@@ -4,7 +4,7 @@ export const site = {
   name: "Wangui Arts",
   artist: "Mary Wangui Mayne",
   role: "Fine artist and artivist",
-  headline: "Identity, memory, threads that hold us",
+  headline: "Identity, memory, threads that hold us.",
   sub: "The threads that hold us, the stories we carry",
   tagline: "African Soul · Original Art · Timeless Stories",
   lede: "Contemporary artworks inspired by African identity, heritage and culture.",

@@ -2,9 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { bioShort, exhibitions, methods, site } from "@/data/site";
 import { works } from "@/data/works";
+import { Pricing } from "@/components/Pricing";
 
 export default function Home() {
-  const hero = works.uzi[4];
+  const hero = works.uzi[0];
   return (
     <>
       {/* Hero */}
@@ -36,7 +37,7 @@ export default function Home() {
       {/* About: one paragraph + read more */}
       <section id="about" aria-labelledby="about-title">
         <div className="wrap about-teaser">
-          <Image className="portrait" src="/media/mary-wangui-mayne.jpg" alt="Portrait of Mary Wangui Mayne, smiling, with long braids and her hand resting under her chin" width={757} height={1010} sizes="(max-width: 820px) 90vw, 360px" />
+          <Image className="portrait" src="/media/mary-wangui-mayne.jpg" alt="Portrait of Mary Wangui Mayne, smiling, with long braids and her hand resting under her chin" width={757} height={1010} sizes="(max-width: 820px) 90vw, 300px" />
           <div className="about-copy">
             <h2 id="about-title">{site.artist}</h2>
             <p className="role">{site.role}</p>
@@ -135,6 +136,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Pricing />
     </>
   );
 }

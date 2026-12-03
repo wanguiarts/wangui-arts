@@ -60,7 +60,7 @@ export const works: Record<MethodId, Artwork[]> = {
     { src: "/works/printmaking-10.jpg", alt: "Red screenprint of a smiling person in a cap and jacket", width: 793, height: 1100 },
   ],
   uzi: [
-    { src: "/works/uzi-01.jpg", alt: "Portrait of a bearded man with curly black hair in a green striped shirt, thread artwork", width: 819, height: 1100 },
+    { src: "/works/uzi-01.jpg", alt: "Portrait of Dedan Kimathi, bearded with curly black hair, in a green striped shirt, thread artwork", width: 819, height: 1100 },
     { src: "/works/uzi-02.jpg", alt: "Standing woman with a beaded collar and colourful wrapped skirt, thread artwork", width: 806, height: 1100 },
     { src: "/works/uzi-03.jpg", alt: "Figure in profile with orange skin, blue top and red skirt, thread artwork", width: 803, height: 1100 },
     { src: "/works/uzi-04.jpg", alt: "Profile portrait in deep red thread with a beaded necklace", width: 821, height: 1100 },
