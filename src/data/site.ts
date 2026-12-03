@@ -139,14 +139,20 @@ export const exhibitions: Exhibition[] = [
   {
     status: "Past",
     title: "Nuneaton Festival of Arts",
-    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
+    venue: "The Atkins Gallery",
     dates: "April 2025",
   },
   { status: "Past", title: "Hinckley Open: HBBC 50 Years", venue: "The Atkins Gallery", dates: "July 2024" },
   {
     status: "Past",
+    title: "NFOA Winning Work Exhibition",
+    venue: "Nuneaton Museum & Art Gallery",
+    dates: "June 2024",
+  },
+  {
+    status: "Past",
     title: "Nuneaton Festival of Arts",
-    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
+    venue: "The Atkins Gallery",
     dates: "April 2024",
   },
   { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2023" },
