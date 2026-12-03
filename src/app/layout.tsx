@@ -7,6 +7,7 @@ import { site } from "@/data/site";
 // To switch the headings font, install another @fontsource package,
 // import it here and change --font-head in globals.css.
 import "@fontsource/abril-fatface/400.css";
+import "@fontsource/cormorant-garamond/500-italic.css";
 import "@fontsource/karla/400.css";
 import "@fontsource/karla/400-italic.css";
 import "@fontsource/karla/600.css";

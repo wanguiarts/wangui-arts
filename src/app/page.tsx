@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { bioShort, exhibitions, methods, site } from "@/data/site";
@@ -11,9 +12,8 @@ export default function Home() {
       {/* Hero */}
       <header className="hero">
         <div className="hero-pattern p-adire" aria-hidden="true" />
-        <div className="wrap hero-in">
+        <div className="wrap hero-in hero-in-light">
           <div className="hero-copy">
-            <p className="kicker">{site.name} · Artist</p>
             <h1>{site.headline}</h1>
             <p className="hero-tag">{site.tagline}</p>
             <p className="hero-lede">{site.lede}</p>
@@ -27,7 +27,7 @@ export default function Home() {
             </div>
           </div>
           <figure className="hero-art">
-            <Image className="arch" src={hero.src} alt={hero.alt} width={hero.width} height={hero.height} priority sizes="(max-width: 820px) 90vw, 420px" />
+            <Image className="arch" src={hero.src} alt={hero.alt} width={hero.width} height={hero.height} priority sizes="(max-width: 820px) 90vw, 340px" />
             <figcaption className="hero-caption">Field Marshal Dedan Kimathi</figcaption>
           </figure>
         </div>
@@ -35,7 +35,8 @@ export default function Home() {
       </header>
 
       {/* About: one paragraph + read more */}
-      <section id="about" aria-labelledby="about-title">
+      <section id="about" className="about-section screen banded band-left" aria-labelledby="about-title">
+        <div className="edge-band left p-adire" aria-hidden="true" />
         <div className="wrap about-teaser">
           <Image className="portrait" src="/media/mary-wangui-mayne.jpg" alt="Portrait of Mary Wangui Mayne, smiling, with long braids and her hand resting under her chin" width={757} height={1010} sizes="(max-width: 820px) 90vw, 300px" />
           <div className="about-copy">
@@ -50,11 +51,12 @@ export default function Home() {
       </section>
 
       {/* Methods intro */}
-      <section id="methods" className="methods-intro p-mud" aria-labelledby="methods-title">
+      <section id="methods" className="methods-intro screen divider banded band-right" aria-labelledby="methods-title">
+        <div className="edge-band right p-adire" aria-hidden="true" />
         <div className="wrap-narrow" style={{ paddingInline: 0 }}>
           <div className="methods-intro-card">
             <h2 id="methods-title">The ways I make</h2>
-            <p style={{ margin: 0, maxWidth: "56ch" }}>
+            <p className="lead">
               Every piece starts with a method. Here are the techniques I use, what they feel like in the hand, and the work they have produced.
             </p>
             <nav className="chips" aria-label="Methods">
@@ -76,10 +78,11 @@ export default function Home() {
           <section
             key={m.id}
             id={m.id}
-            className={`method${i % 2 ? " reverse" : ""}`}
+            className={`method screen divider banded ${i % 2 ? "reverse band-left" : "band-right"}`}
             style={{ background: m.bg, color: m.fg }}
             aria-labelledby={`${m.id}-title`}
           >
+            <div className={`edge-band ${i % 2 ? "left" : "right"} p-adire`} aria-hidden="true" />
             <div className="wrap method-in">
               <div className="method-copy">
                 <div className={`swatch p-${m.pattern}`} aria-hidden="true" />
@@ -105,11 +108,11 @@ export default function Home() {
       })}
 
       {/* Exhibitions */}
-      <section id="exhibitions" className="exhibitions" aria-labelledby="ex-title">
-        <div className="kente" aria-hidden="true" />
-        <div className="wrap exhibitions-in" style={{ maxWidth: 1180 }}>
+      <section id="exhibitions" className="exhibitions screen divider banded band-right" aria-labelledby="ex-title">
+        <div className="edge-band right p-adire" aria-hidden="true" />
+        <div className="wrap exhibitions-in">
           <h2 id="ex-title">Exhibitions</h2>
-          <ol className="ex-list">
+          <ol className="ex-list" style={{ ["--rows" as string]: Math.ceil(exhibitions.length / 2) } as CSSProperties}>
             {exhibitions.map((e) => (
               <li className="ex-item" key={`${e.title}-${e.dates}`}>
                 <span className={`ex-status${e.status === "Past" ? "" : " live"}`}>{e.status}</span>
@@ -125,7 +128,8 @@ export default function Home() {
       </section>
 
       {/* More work */}
-      <section className="more p-tri" aria-labelledby="more-title">
+      <section className="more divider banded band-left" aria-labelledby="more-title">
+        <div className="edge-band left p-adire" aria-hidden="true" />
         <div className="wrap-narrow">
           <div className="more-card">
             <h2 id="more-title">More work</h2>

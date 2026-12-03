@@ -26,19 +26,22 @@ export default async function MethodPage({ params }: Props) {
 
   return (
     <>
-      <section style={{ background: m.bg, color: m.fg, borderBottom: "6px solid var(--ink)" }}>
-        <div className="wrap page-head" style={{ paddingBlock: "120px 96px" }}>
+      <section className="banded band-right" style={{ background: m.bg, color: m.fg }}>
+        <div className="edge-band right p-adire" aria-hidden="true" />
+        <div className="wrap page-head">
           <Link className="back" href={`/#${m.id}`}>
             ← All methods
           </Link>
           <div className={`swatch p-${m.pattern}`} aria-hidden="true" />
-          <h1 style={{ fontSize: "clamp(2.8rem, 6vw, 5rem)", color: m.heading }}>{m.title}</h1>
-          <p style={{ margin: 0, fontSize: "1.25rem", maxWidth: "52ch" }}>{m.description}</p>
+          <h1 style={{ fontSize: "clamp(2rem, min(4vw, 6.5vh), 3.25rem)", color: m.heading }}>{m.title}</h1>
+          <p className="lead">{m.description}</p>
           <p className="kicker" style={{ fontSize: "0.85rem" }}>
             {items.length} works
           </p>
         </div>
       </section>
+
+      <div className="kente" aria-hidden="true" />
 
       {m.id === "installations" && (
         <div className="wrap statement">

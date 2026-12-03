@@ -10,21 +10,22 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <>
-      <div className="wrap page-head">
-        <Link className="back" href="/">
-          ← Home
-        </Link>
-        <h1 className="page-title">{site.artist}</h1>
-        <p className="role">{site.role}</p>
-      </div>
+    <section className="about-page-section screen banded band-right">
+      <div className="edge-band right p-adire" aria-hidden="true" />
       <div className="wrap about-page">
-        <Image className="portrait" src="/media/mary-wangui-mayne.jpg" alt="Portrait of Mary Wangui Mayne, smiling, with long braids and her hand resting under her chin" width={757} height={1010} sizes="(max-width: 820px) 90vw, 300px" priority />
-        <div className="prose" style={{ flex: "1 1 480px", minWidth: 0 }}>
+        <div className="about-side">
+          <Link className="back" href="/">
+            ← Home
+          </Link>
+          <h1 className="page-title">{site.artist}</h1>
+          <p className="role">{site.role}</p>
+          <Image className="portrait" src="/media/mary-wangui-mayne.jpg" alt="Portrait of Mary Wangui Mayne, smiling, with long braids and her hand resting under her chin" width={757} height={1010} sizes="(max-width: 820px) 90vw, 320px" priority />
+        </div>
+        <div className="prose">
           {bioFull.map((p) => (
             <p key={p.slice(0, 24)}>{p}</p>
           ))}
-          <h2 style={{ fontSize: "1.6rem", color: "var(--red)", margin: "2.5rem 0 1rem" }}>Disciplines</h2>
+          <h2>Disciplines</h2>
           <ul className="tags">
             {disciplines.map((d) => (
               <li key={d}>{d}</li>
@@ -32,6 +33,6 @@ export default function AboutPage() {
           </ul>
         </div>
       </div>
-    </>
+    </section>
   );
 }

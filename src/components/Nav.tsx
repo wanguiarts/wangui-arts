@@ -14,6 +14,7 @@ export function Nav() {
       <div className="wrap nav-in">
         <Link href="/" className="nav-brand" onClick={close}>
           {site.name}
+          <span className="nav-brand-sub">Fine Arts Artivist</span>
         </Link>
         <button
           className="nav-toggle"

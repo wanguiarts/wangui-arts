@@ -1,7 +1,7 @@
 import type { Exhibition, Method } from "./types";
 
 export const site = {
-  name: "Wangui Arts",
+  name: "WanguiArts",
   artist: "Mary Wangui Mayne",
   role: "Fine artist and artivist",
   headline: "Identity, memory, threads that hold us.",
@@ -49,9 +49,9 @@ export const methods: Method[] = [
     label: "Uzi",
     description:
       "Art made with string and thread, wound, stretched and knotted into pattern, line and form. The string does the drawing.",
-    bg: "var(--red)",
-    fg: "var(--sand)",
-    heading: "var(--gold)",
+    bg: "var(--cream)",
+    fg: "var(--ink)",
+    heading: "var(--red)",
     pattern: "zig",
     featured: [4, 1, 9, 10],
   },
@@ -61,9 +61,9 @@ export const methods: Method[] = [
     label: "Print",
     description:
       "Carved and inked blocks and plates, pressed by hand. Each print is part of a series and every impression is slightly different.",
-    bg: "var(--gold)",
+    bg: "var(--cream-2)",
     fg: "var(--ink)",
-    heading: "var(--ink)",
+    heading: "var(--clay)",
     pattern: "tri",
     featured: [0, 2, 9, 3],
   },
@@ -73,9 +73,9 @@ export const methods: Method[] = [
     label: "Install",
     description:
       "Works that fill a space, combining portraits with earth, wood, textiles and thread, made to be walked around and looked into. Honouring ‘Mau Mau’ Heroes is a tribute to the freedom fighters, among them her own grandfathers.",
-    bg: "var(--umber)",
-    fg: "var(--sand)",
-    heading: "var(--gold)",
+    bg: "var(--cream)",
+    fg: "var(--ink)",
+    heading: "var(--umber)",
     pattern: "adire",
     featured: [0],
     shownAt: "Shown at MUUNGANO: Unity in Creativity, The Atkins Gallery, 15 to 26 June 2026.",
@@ -86,7 +86,7 @@ export const methods: Method[] = [
     label: "Paint",
     description:
       "Painted figures, dancers, landscapes and spray paint portraits, from stark black and white silhouettes to bold colour.",
-    bg: "var(--sand)",
+    bg: "var(--cream-2)",
     fg: "var(--ink)",
     heading: "var(--red)",
     pattern: "mud",
@@ -98,9 +98,9 @@ export const methods: Method[] = [
     label: "Portrait",
     description:
       "Faces and figures in graphite, charcoal, coloured pencil and mixed media on plaster and fabric, made to capture character as well as likeness.",
-    bg: "var(--orange)",
+    bg: "var(--cream)",
     fg: "var(--ink)",
-    heading: "var(--ink)",
+    heading: "var(--orange-deep)",
     pattern: "dots",
     featured: [3, 6, 11, 13],
   },
@@ -110,9 +110,9 @@ export const methods: Method[] = [
     label: "Misc",
     description:
       "Pieces that don’t sit neatly elsewhere: a book cover design, mixed media experiments and illustrated scenes.",
-    bg: "var(--clay)",
-    fg: "var(--sand)",
-    heading: "var(--gold)",
+    bg: "var(--cream-2)",
+    fg: "var(--ink)",
+    heading: "var(--clay)",
     pattern: "kente",
     featured: [2, 4, 6],
   },
