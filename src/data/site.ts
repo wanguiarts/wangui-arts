@@ -145,7 +145,7 @@ export const methods: Method[] = [
     title: "Early Works 2000–2006",
     label: "Early",
     description:
-      "Where the practice began: artwork, sculpture, photography and digital work made between 2000 and 2006.",
+      "Where the practice began: student works made between 2000 and 2006 while studying at Creative Arts Centre, Nairobi and Kenyatta University, Nairobi.",
     bg: "var(--cream)",
     fg: "var(--ink)",
     heading: "var(--clay)",
