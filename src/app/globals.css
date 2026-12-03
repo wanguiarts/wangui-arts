@@ -615,6 +615,14 @@ video {
 .contact-list a:hover {
   color: var(--gold);
 }
+.contact-icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.contact-icon {
+  flex: none;
+}
 .footer {
   background: var(--ink);
   color: var(--muted);

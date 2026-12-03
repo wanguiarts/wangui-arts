@@ -110,7 +110,7 @@ export default function Home() {
           <h2 id="ex-title">Exhibitions</h2>
           <ol className="ex-list">
             {exhibitions.map((e) => (
-              <li className="ex-item" key={e.title}>
+              <li className="ex-item" key={`${e.title}-${e.dates}`}>
                 <span className={`ex-status${e.status === "Past" ? "" : " live"}`}>{e.status}</span>
                 <span className="ex-main">
                   <span className="ex-title">{e.title}</span>

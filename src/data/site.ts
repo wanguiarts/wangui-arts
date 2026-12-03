@@ -15,6 +15,8 @@ export const site = {
     phoneHref: "tel:+447904808998",
     instagram: "@wanguiarts",
     instagramUrl: "https://www.instagram.com/wanguiarts/",
+    linkedin: "Mary Wangui Mayne",
+    linkedinUrl: "https://www.linkedin.com/in/mary-wangui-mayne-2005503ba",
   },
 };
 
@@ -27,7 +29,7 @@ export const bioFull = [
   "Mary Wangui Mayne is a Kenyan-born, UK-based fine artist and artivist whose multidisciplinary practice uses art to promote social change, dialogue and empowerment. Her work explores African identity, migration, belonging, racial justice, cultural memory and inequality, amplifying underrepresented voices and challenging dominant narratives.",
   "Working across drawing, painting, sculpture, photography, printmaking and her signature Uzi string-art mixed-media practice, Mary explores personal and collective histories, connecting heritage, displacement, resilience and cultural pride.",
   "Her fifteen years of experience in community and housing support inform her empathetic, ethical and socially engaged approach. She values collaboration, inclusion and creating respectful spaces for dialogue around complex social and cultural issues.",
-  "Mary has exhibited at the NWSLC Hinckley campus, Nuneaton Museum & Art Gallery, Hinckley Open Exhibition Nuneaton Festival of Arts, Leeds University & Bridge Street Community Church in Leeds for the Racial Justice Network event ‘Psychic Tombs’, receiving recognition for her work. As an independent artivist, she is committed to developing creative projects that honour overlooked histories, celebrate African cultural heritage, challenge racial injustice and inspire reflection, connection and positive social change.",
+  "Mary has exhibited at the NWSLC Hinckley campus, Nuneaton Museum & Art Gallery, Hinckley Open Exhibition Nuneaton Festival of Arts, Leeds University & Bridge Community Centre in Leeds for the Racial Justice Network event ‘Psychic Tombs’, receiving recognition for her work. As an independent artivist, she is committed to developing creative projects that honour overlooked histories, celebrate African cultural heritage, challenge racial injustice and inspire reflection, connection and positive social change.",
 ];
 
 export const disciplines = [
@@ -117,29 +119,44 @@ export const methods: Method[] = [
   },
 ];
 
+/** Listed oldest first. */
 export const exhibitions: Exhibition[] = [
-  { status: "Current", title: "[Current exhibition]", venue: "[Venue, city]", dates: "[DATES]" },
-  { status: "Upcoming", title: "[Upcoming exhibition]", venue: "[Venue, city]", dates: "[DATES]" },
   {
     status: "Past",
-    title: "MUUNGANO: Unity in Creativity",
-    venue: "BA (Hons) Creative Practice Level Six exhibition, The Atkins Gallery",
-    dates: "15 to 26 June 2026",
+    title: "RAW: Leicester College HNC Photography Exhibition",
+    venue: "Leicester Guildhall, Leicester",
+    dates: "27 May to 3 June 2016",
+  },
+  { status: "Past", title: "Hinckley Open: Platinum Jubilee", venue: "The Atkins Gallery", dates: "June 2022" },
+  { status: "Past", title: "Hinckley Open: What Makes a Home", venue: "The Atkins Gallery", dates: "July 2023" },
+  { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2023" },
+  {
+    status: "Past",
+    title: "Nuneaton Festival of Arts",
+    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
+    dates: "April 2024",
+  },
+  { status: "Past", title: "Hinckley Open: HBBC 50 Years", venue: "The Atkins Gallery", dates: "July 2024" },
+  {
+    status: "Past",
+    title: "Nuneaton Festival of Arts",
+    venue: "The Atkins Gallery; winning work displayed at Nuneaton Museum & Art Gallery",
+    dates: "April 2025",
+  },
+  { status: "Past", title: "This Is Me", venue: "NWSLC College", dates: "July 2025" },
+  { status: "Past", title: "Hinckley Open: The Art of Music", venue: "The Atkins Gallery", dates: "July 2025" },
+  {
+    status: "Past",
+    title: "Psychic Tombs: In Between Shores",
+    venue: "Racial Justice Network, Leeds University and Bridge Community Centre, Leeds",
+    dates: "October 2026",
   },
   {
     status: "Past",
-    title: "In Between Shores",
-    venue: "Shown at Psychic Tombs, Racial Justice Network, Leeds University and Bridge Street Community Church, Leeds",
-    dates: "2026",
+    title: "Black at Sussex Conference",
+    venue: "Bramley House, University of Sussex",
+    dates: "October 2026",
   },
-  {
-    status: "Past",
-    title: "Hinckley Open Exhibition, Nuneaton Festival of Arts",
-    venue: "Hinckley and Nuneaton",
-    dates: "2026",
-  },
-  { status: "Past", title: "Nuneaton Museum & Art Gallery", venue: "Nuneaton", dates: "2026" },
-  { status: "Past", title: "NWSLC Hinckley campus", venue: "Hinckley", dates: "2026" },
 ];
 
 /** Artist statement for the Mau Mau installation, shown on /work/installations. */
