@@ -1,7 +1,7 @@
 // Artworks by method. Add a piece: drop the image in /public/works and add a line here.
 import type { Artwork, MethodId } from "./types";
 
-/** Early works 2000–2006, shown on /early-works. Add images here as /works/early-01.jpg etc. */
+/** Early works 2000–2006, shown on /work/early. Add images here as /works/early-NN.jpg. */
 export const earlyWorks: Artwork[] = [
   { src: "/works/early-01.jpg", alt: "Watercolour still life of a wicker basket of fruit with a pineapple, grapes, pomegranate, bananas and cherries on a blue and black background", width: 832, height: 1200 },
   { src: "/works/early-02.jpg", alt: "Painted portrait of Bob Marley, smiling with arms folded in a black jumper, on a red, gold and green background with his name in script", width: 790, height: 1200 },
@@ -13,9 +13,36 @@ export const earlyWorks: Artwork[] = [
   { src: "/works/early-08.jpg", alt: "Painted profile portrait in bold flat tones with white hair and a hoop earring on a black background", width: 838, height: 1200 },
   { src: "/works/early-09.jpg", alt: "Watercolour studies of an armadillo, a leaping cheetah and a giraffe on cream paper", width: 904, height: 1200 },
   { src: "/works/early-10.jpg", alt: "Watercolour studies of birds: a pigeon, a hoopoe, a crow, a sparrow, a peacock and a turkey", width: 861, height: 1200 },
+  { src: "/works/early-11.jpg", alt: "Black and white relief print of a seated woman with long dark hair looking over her shoulder, hugging her knees", width: 763, height: 1200 },
+  { src: "/works/early-12.jpg", alt: "Black ink figure of a muscular man in a headband with folded arms and a wristwatch, on blue paper", width: 841, height: 1200 },
+  { src: "/works/early-13.jpg", alt: "Pencil portrait of a young woman with long dark hair and a side curl", width: 849, height: 1200 },
+  { src: "/works/early-14.jpg", alt: "Pencil portrait of a young girl with a short bob and fringe, in a collared top", width: 849, height: 1200 },
+  { src: "/works/early-15.jpg", alt: "Pencil portrait of a smiling girl with a fringe and bunches tied with ribbons", width: 849, height: 1200 },  { src: "/works/early-17.jpg", alt: "Pencil portrait of an older man with a moustache and a bow tie", width: 849, height: 1200 },
+  { src: "/works/early-18.jpg", alt: "Pencil portrait of a woman with short wavy hair and a wide shirt collar", width: 849, height: 1200 },
+  { src: "/works/early-19.jpg", alt: "Pencil portrait of a man with swept-back wavy hair and an open-collared shirt", width: 849, height: 1200 },
+  { src: "/works/early-20.jpg", alt: "Pencil drawing of two hippos with open mouths facing each other in a river, with trees behind", width: 1000, height: 707 },
+  { src: "/works/early-21.jpg", alt: "Pencil drawing of three zebras grooming each other beside a lake, with hills and birds in the distance", width: 1000, height: 707 },
+  { src: "/works/early-22.jpg", alt: "Pencil drawing of elephants by a twisted tree on the savannah, with a river and hills behind", width: 1000, height: 687 },
+  { src: "/works/early-23.jpg", alt: "Pencil drawing of three lionesses on grass looking towards a glowing moon in a night sky", width: 1000, height: 654 },
+  { src: "/works/early-24.jpg", alt: "Four exhibition photographs of tall red metal figure sculptures beside a display of graphic design boards", width: 900, height: 1200 },
+  { src: "/works/early-25.jpg", alt: "Scanned exhibition photographs of the red metal figure sculptures and a storybook design board", width: 857, height: 1200 },
+  { src: "/works/early-26.jpg", alt: "Airline brochure design spread on in-flight catering and entertainment, with food photographs and a seat-back screen", width: 1135, height: 1200 },
+  { src: "/works/early-27.jpg", alt: "Airline brochure design spread with a route map of Africa and a page on the airline’s vision and values", width: 1156, height: 1200 },
+  { src: "/works/early-28.jpg", alt: "Airline poster design with a red paper plane looping over a departures board, headed “It’s not just flying… it’s how you fly”", width: 862, height: 1200 },
+  { src: "/works/early-29.jpg", alt: "Exhibition poster design of a bungee jumper against a blue sky, headed “There are better ways to get there!”", width: 864, height: 1200 },
+  { src: "/works/early-30.jpg", alt: "Expo poster design of a woman reading in an aircraft seat, headed “Where style meets comfort”", width: 872, height: 1200 },
+  { src: "/works/early-31.jpg", alt: "Shop poster design for Super Bargains Cash and Carry in purple and orange lettering over frosted trees", width: 833, height: 1200 },
+  { src: "/works/early-32.jpg", alt: "Calendar page design for February 2005 featuring a cowrie-shell decorated ornament in blue", width: 863, height: 1200 },
+  { src: "/works/early-33.jpg", alt: "Advert design for ginger snaps on a turquoise background with pixel lettering reading “shed your inhibitions”", width: 1200, height: 873 },
+  { src: "/works/early-34.jpg", alt: "Advert design for ginger snaps herbal tea with a cup and biscuits and pixel lettering reading “pure bliss”", width: 1200, height: 906 },
+  { src: "/works/early-35.jpg", alt: "Black and white direction sign design with a left arrow and a chapel symbol", width: 1200, height: 852 },
+  { src: "/works/early-36.jpg", alt: "Black and white direction sign design with a right arrow and a shopping basket symbol for a shopping centre", width: 1200, height: 849 },
+  { src: "/works/early-37.jpg", alt: "Black and white sign design for a sociology department with three figures inside a diamond", width: 849, height: 1200 },
+  { src: "/works/early-38.jpg", alt: "Black and white direction sign design with a left arrow and a hand holding a fly whisk for an administration block", width: 1200, height: 849 },
 ];
 
 export const works: Record<MethodId, Artwork[]> = {
+  early: earlyWorks,
   misc: [
     { src: "/works/misc-01.jpg", alt: "Hand drawn book cover design for Animal Farm, showing a pig in a flag patterned suit standing on a map of Africa", width: 1000, height: 760 },
     { src: "/works/misc-02.jpg", alt: "Black silhouette portrait with a butterfly shaped earring, overlaid with red ink splashes", width: 749, height: 1000 },

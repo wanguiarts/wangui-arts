@@ -6,7 +6,8 @@ export type MethodId =
   | "portraiture"
   | "sculpture"
   | "photography"
-  | "misc";
+  | "misc"
+  | "early";
 
 export type Artwork = {
   src: string;

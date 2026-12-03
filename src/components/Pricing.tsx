@@ -1,7 +1,7 @@
 export function Pricing() {
   return (
-    <section id="pricing" className="pricing screen divider banded band-left" aria-labelledby="pricing-title">
-      <div className="edge-band left p-adire" aria-hidden="true" />
+    <section id="pricing" className="pricing screen divider banded band-right" aria-labelledby="pricing-title">
+      <div className="edge-band right p-adire" aria-hidden="true" />
       <div className="wrap pricing-in">
         <header className="pricing-head">
           <h2 id="pricing-title">Artwork, Prints &amp; Pricing</h2>

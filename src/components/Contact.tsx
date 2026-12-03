@@ -3,8 +3,8 @@ import { site } from "@/data/site";
 export function Contact() {
   const c = site.contact;
   return (
-    <section className="contact divider banded band-right" id="contact" aria-labelledby="contact-title">
-      <div className="edge-band right p-adire" aria-hidden="true" />
+    <section className="contact divider banded band-left" id="contact" aria-labelledby="contact-title">
+      <div className="edge-band left p-adire" aria-hidden="true" />
       <div className="wrap-narrow contact-in">
         <h2 id="contact-title">Let’s Talk About Art</h2>
         <p className="contact-lead">

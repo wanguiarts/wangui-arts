@@ -140,6 +140,18 @@ export const methods: Method[] = [
     pattern: "kente",
     featured: [2, 4, 6],
   },
+  {
+    id: "early",
+    title: "Early Works 2000–2006",
+    label: "Early",
+    description:
+      "Where the practice began: artwork, sculpture, photography and digital work made between 2000 and 2006.",
+    bg: "var(--cream)",
+    fg: "var(--ink)",
+    heading: "var(--clay)",
+    pattern: "dots",
+    featured: [4, 1, 0, 17],
+  },
 ];
 
 /** Listed newest first. */

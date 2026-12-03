@@ -108,8 +108,8 @@ export default function Home() {
       })}
 
       {/* Exhibitions */}
-      <section id="exhibitions" className="exhibitions screen divider banded band-right" aria-labelledby="ex-title">
-        <div className="edge-band right p-adire" aria-hidden="true" />
+      <section id="exhibitions" className="exhibitions screen divider banded band-left" aria-labelledby="ex-title">
+        <div className="edge-band left p-adire" aria-hidden="true" />
         <div className="wrap exhibitions-in">
           <h2 id="ex-title">Exhibitions</h2>
           <ol className="ex-list" style={{ ["--rows" as string]: Math.ceil(exhibitions.length / 2) } as CSSProperties}>
