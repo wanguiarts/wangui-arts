@@ -1,6 +1,20 @@
 // Artworks by method. Add a piece: drop the image in /public/works and add a line here.
 import type { Artwork, MethodId } from "./types";
 
+/** Early works 2000–2006, shown on /early-works. Add images here as /works/early-01.jpg etc. */
+export const earlyWorks: Artwork[] = [
+  { src: "/works/early-01.jpg", alt: "Watercolour still life of a wicker basket of fruit with a pineapple, grapes, pomegranate, bananas and cherries on a blue and black background", width: 832, height: 1200 },
+  { src: "/works/early-02.jpg", alt: "Painted portrait of Bob Marley, smiling with arms folded in a black jumper, on a red, gold and green background with his name in script", width: 790, height: 1200 },
+  { src: "/works/early-03.jpg", alt: "Watercolour of pale yellow and pink roses with soft blue leaves on a warm golden background", width: 779, height: 1200 },
+  { src: "/works/early-04.jpg", alt: "Still life painting of green vases and a bowl arranged around a block on a wooden table against black", width: 1200, height: 708 },
+  { src: "/works/early-05.jpg", alt: "Watercolour of a smiling Maasai woman in a pink shuka and blue cloth with beaded necklaces and earrings", width: 780, height: 1200 },
+  { src: "/works/early-06.jpg", alt: "Close-up painted portrait of Bob Marley laughing, framed by long dreadlocks", width: 858, height: 1200 },
+  { src: "/works/early-07.jpg", alt: "Still life painting of a copper canister, a blue bucket on purple drapery and a cream bottle against black", width: 1000, height: 672 },
+  { src: "/works/early-08.jpg", alt: "Painted profile portrait in bold flat tones with white hair and a hoop earring on a black background", width: 838, height: 1200 },
+  { src: "/works/early-09.jpg", alt: "Watercolour studies of an armadillo, a leaping cheetah and a giraffe on cream paper", width: 904, height: 1200 },
+  { src: "/works/early-10.jpg", alt: "Watercolour studies of birds: a pigeon, a hoopoe, a crow, a sparrow, a peacock and a turkey", width: 861, height: 1200 },
+];
+
 export const works: Record<MethodId, Artwork[]> = {
   misc: [
     { src: "/works/misc-01.jpg", alt: "Hand drawn book cover design for Animal Farm, showing a pig in a flag patterned suit standing on a map of Africa", width: 1000, height: 760 },
