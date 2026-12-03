@@ -466,14 +466,14 @@ video {
   gap: clamp(32px, 5vw, 72px);
 }
 .portrait {
-  flex: 0 1 min(300px, calc((100svh - 220px) * 0.75));
-  width: 100%;
+  flex: none;
+  width: min(150px, calc((100svh - 220px) * 0.375));
   height: auto;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: 50% 30%;
-  border: 6px solid var(--gold);
-  box-shadow: 10px 10px 0 var(--red);
+  border: 4px solid var(--gold);
+  box-shadow: 6px 6px 0 var(--red);
 }
 .about-copy {
   flex: 1 1 480px;
@@ -496,7 +496,7 @@ video {
 }
 .bio-lead {
   margin: 0;
-  font-size: 1.02rem;
+  font-size: 0.94rem;
   line-height: 1.65;
   max-width: 58ch;
 }
@@ -746,11 +746,11 @@ video {
   justify-content: center;
   gap: clamp(10px, 2vh, 28px);
 }
+/* Title with the introduction sentence on one line underneath it */
 .pricing-head {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px 40px;
+  flex-direction: column;
+  gap: 6px;
 }
 .pricing h2 {
   font-size: clamp(2rem, min(4vw, 6.5vh), 3.25rem);
@@ -758,58 +758,70 @@ video {
 }
 .pricing-lead {
   margin: 0;
-  flex: 1 1 360px;
-  max-width: 60ch;
   font-family: "Cormorant Garamond", Georgia, serif;
   font-style: italic;
   font-weight: 500;
-  font-size: 1.15rem;
-  line-height: 1.45;
+  font-size: clamp(0.95rem, 1.35vw, 1.1rem);
+  line-height: 1.4;
 }
-.pricing-cols {
+@media (min-width: 1000px) {
+  .pricing-lead { white-space: nowrap; }
+}
+.pricing-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: clamp(20px, 3vw, 40px);
-  align-items: start;
+  gap: clamp(14px, 2vw, 28px);
+  align-items: stretch;
 }
-.pricing-col {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(8px, 1.4vh, 14px);
-  font-size: clamp(0.88rem, 1.9vh, 0.98rem);
-  line-height: 1.5;
+.pricing-row-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.pricing-col p {
-  margin: 0;
+.pricing-row-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-.pricing h3 {
-  font-size: clamp(1.15rem, 2.6vh, 1.45rem);
-  padding-bottom: 6px;
-  border-bottom: 3px solid var(--gold);
-  align-self: flex-start;
-}
-.pricing-col h3:not(:first-child) {
-  margin-top: 6px;
+@media (max-width: 980px) {
+  .pricing-row-3,
+  .pricing-row-2 {
+    grid-template-columns: 1fr;
+  }
 }
 .pricing-card {
   background: #fffaf0;
   border: 2px solid var(--ink);
   box-shadow: 4px 4px 0 var(--gold);
-  padding: clamp(10px, 1.8vh, 18px) 16px;
+  padding: clamp(10px, 1.8vh, 18px) clamp(14px, 1.4vw, 20px);
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: clamp(4px, 0.9vh, 8px);
+  font-size: clamp(0.86rem, 1.85vh, 0.96rem);
+  line-height: 1.5;
 }
-.pricing-card h4,
+.pricing-card p,
+.pricing-card h3 {
+  margin: 0;
+}
+.pricing-kicker {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-ink);
+}
+.pricing-card h3 {
+  font-family: var(--font-head), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.05rem, 2.4vh, 1.3rem);
+  line-height: 1.2;
+  color: var(--red);
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--gold);
+  align-self: flex-start;
+}
 .pricing-cta h4 {
   margin: 0;
   font-family: var(--font-head), Georgia, serif;
   font-weight: 400;
   font-size: 1.05rem;
-  color: var(--red);
-}
-.pricing-card p {
-  margin: 0;
+  color: var(--ink);
 }
 .pricing-options {
   margin: 0;
@@ -824,7 +836,7 @@ video {
   padding-left: 10px;
 }
 .pricing-options strong {
-  display: block;
+  color: var(--ink);
 }
 .pricing-cta {
   margin-top: 4px;
@@ -836,9 +848,6 @@ video {
   flex-direction: column;
   align-items: flex-start;
   gap: 10px;
-}
-.pricing-cta h4 {
-  color: var(--ink);
 }
 .pricing-cta .btn {
   padding: 0.6rem 1.2rem;
@@ -878,6 +887,19 @@ video {
   font-weight: 500;
   font-size: 1.2rem;
   line-height: 1.45;
+}
+/* Enquiry box (moved here from Pricing) */
+.contact .contact-lead {
+  max-width: 40ch;
+  font-size: 1.35rem;
+}
+.contact .contact-detail {
+  max-width: 62ch;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.55;
 }
 .contact-list {
   list-style: none;
@@ -953,7 +975,7 @@ video {
 }
 .about-side .portrait {
   flex: none;
-  width: 100%;
+  width: 50%;
   margin-top: 8px;
 }
 .about-page .prose {
@@ -961,7 +983,7 @@ video {
   min-width: 0;
 }
 .about-page .prose p {
-  font-size: clamp(0.98rem, 2.1vh, 1.1rem);
+  font-size: clamp(0.9rem, 1.95vh, 1rem);
   line-height: 1.55;
   margin-bottom: 0.9rem;
   max-width: 72ch;

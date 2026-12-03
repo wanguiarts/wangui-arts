@@ -3,20 +3,24 @@ import { site } from "@/data/site";
 export function Contact() {
   const c = site.contact;
   return (
-    <section className="contact divider banded band-left" id="contact" aria-labelledby="contact-title">
-      <div className="edge-band left p-adire" aria-hidden="true" />
+    <section className="contact divider banded band-right" id="contact" aria-labelledby="contact-title">
+      <div className="edge-band right p-adire" aria-hidden="true" />
       <div className="wrap-narrow contact-in">
-        <h2 id="contact-title">Let’s talk about art</h2>
-        <p>Interested in a piece, a commission or a collaboration? Get in touch and I will reply as soon as I can.</p>
-        <a className="btn" href={`mailto:${c.email}`}>
+        <h2 id="contact-title">Let’s Talk About Art</h2>
+        <p className="contact-lead">
+          Interested in a piece, a commission or a collaboration? Get in touch and I will reply as soon as I can.
+        </p>
+        <p className="contact-detail">
+          For enquiries about a particular piece, please include the artwork title or image, your preferred size and
+          whether you would like a paper or canvas print, or a made-to-order Uzi artwork. I will be happy to confirm
+          availability and provide a personalised price quotation.
+        </p>
+        <a className="btn btn-dark" href={`mailto:${c.email}`}>
           Email me
         </a>
         <ul className="contact-list">
           <li>
             Tel: <a href={c.phoneHref}>{c.phone}</a>
-          </li>
-          <li>
-            Email: <a href={`mailto:${c.email}`}>{c.email}</a>
           </li>
           <li>
             Instagram:{" "}

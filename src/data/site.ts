@@ -53,7 +53,7 @@ export const methods: Method[] = [
     fg: "var(--ink)",
     heading: "var(--red)",
     pattern: "zig",
-    featured: [4, 1, 9, 10],
+    featured: [2, 3, 5, 6],
   },
   {
     id: "printmaking",
@@ -103,6 +103,30 @@ export const methods: Method[] = [
     heading: "var(--orange-deep)",
     pattern: "dots",
     featured: [3, 6, 11, 13],
+  },
+  {
+    id: "sculpture",
+    title: "Sculpture",
+    label: "Sculpt",
+    description:
+      "Figures, creatures and forms in clay, plaster, papier mâché, bark and mixed media, from raised reliefs on canvas to free-standing pieces.",
+    bg: "var(--cream-2)",
+    fg: "var(--ink)",
+    heading: "var(--umber)",
+    pattern: "mud",
+    featured: [7, 1, 4, 16],
+  },
+  {
+    id: "photography",
+    title: "Photography",
+    label: "Photo",
+    description:
+      "Studio portraits, still life, landscapes and alternative processes, including cyanotypes and photo transfers.",
+    bg: "var(--cream)",
+    fg: "var(--ink)",
+    heading: "var(--red)",
+    pattern: "zig",
+    featured: [2, 8, 12, 5],
   },
   {
     id: "misc",

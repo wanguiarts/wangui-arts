@@ -4,6 +4,8 @@ export type MethodId =
   | "installations"
   | "painting"
   | "portraiture"
+  | "sculpture"
+  | "photography"
   | "misc";
 
 export type Artwork = {

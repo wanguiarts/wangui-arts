@@ -29,9 +29,8 @@ export function Nav() {
           <Link href="/#methods" onClick={close}>Methods</Link>
           <Link href="/#exhibitions" onClick={close}>Exhibitions</Link>
           <Link href="/#pricing" onClick={close}>Pricing</Link>
-          <span style={{ opacity: 0.4, cursor: "default" }}>
-            More work
-          </span>
+          <Link href="/work/sculpture" onClick={close}>Sculpture</Link>
+          <Link href="/work/photography" onClick={close}>Photography</Link>
           <Link href="#contact" className="nav-cta" onClick={close}>
             Contact
           </Link>

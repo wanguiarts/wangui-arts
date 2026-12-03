@@ -127,20 +127,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* More work */}
-      <section className="more divider banded band-left" aria-labelledby="more-title">
-        <div className="edge-band left p-adire" aria-hidden="true" />
-        <div className="wrap-narrow">
-          <div className="more-card">
-            <h2 id="more-title">More work</h2>
-            <p>2000 to 2006 artwork, sculpture, commissions, photography and digital work.</p>
-            <span className="btn btn-dark" style={{ opacity: 0.5, cursor: "default" }}>
-              Coming soon
-            </span>
-          </div>
-        </div>
-      </section>
-
       <Pricing />
     </>
   );
