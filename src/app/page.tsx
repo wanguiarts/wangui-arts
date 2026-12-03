@@ -27,9 +27,10 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="hero-art">
+          <figure className="hero-art">
             <Image className="arch" src={hero.src} alt={hero.alt} width={hero.width} height={hero.height} priority sizes="(max-width: 820px) 90vw, 420px" />
-          </div>
+            <figcaption className="hero-caption">Field Marshal Dedan Kimathi</figcaption>
+          </figure>
         </div>
         <div className="kente" aria-hidden="true" />
       </header>

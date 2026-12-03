@@ -303,8 +303,17 @@ video {
 .hero-art {
   flex: 1 1 340px;
   min-width: 0;
+  margin: 0;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.hero-caption {
+  font-family: var(--font-head), Georgia, serif;
+  font-size: 1.15rem;
+  color: var(--gold);
+  text-align: center;
 }
 .arch {
   width: 100%;
