@@ -9,7 +9,7 @@ export const site = {
   lede: "Contemporary artworks inspired by African identity, heritage and culture.",
   moreWorkUrl: "https://claude.ai/artifact/CfzfY3HWkAfCWQd3VHZiVr",
   /** Google Tag Manager container ("GTM-…") or GA4 measurement ID ("G-…"). Empty = off. */
-  googleAnalyticsId: "GTM-PRZ4XLCK",
+  googleAnalyticsId: "G-0VMMKEQ5YP",
   /** Google Search Console HTML-tag verification code. Empty = no tag. */
   googleSiteVerification: "EH95cUZvZswZ87WApWhJwzskPppX_wyZA27M9Xfp95k",
   contact: {
