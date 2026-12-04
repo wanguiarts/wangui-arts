@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Nav } from "@/components/Nav";
 import { Contact } from "@/components/Contact";
 import { site } from "@/data/site";
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Contact />
         <footer className="footer">© {new Date().getFullYear()} {site.name}. All artwork is original.</footer>
+        <Analytics />
       </body>
     </html>
   );
