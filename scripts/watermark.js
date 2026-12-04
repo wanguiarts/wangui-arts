@@ -12,7 +12,7 @@ const sharp = require(path.join(proj, "node_modules", "sharp"));
 const pub = path.join(proj, "public", "works");
 const orig = path.join(proj, "originals", "works");
 const wmPath = path.join(proj, "originals", "watermark.png");
-const OPACITY = 0.6;
+const OPACITY = 0.45;
 
 (async () => {
   fs.mkdirSync(orig, { recursive: true });
@@ -32,7 +32,7 @@ const OPACITY = 0.6;
     const W = rot ? meta.height : meta.width;
     const H = rot ? meta.width : meta.height;
     const short = Math.min(W, H);
-    const wmW = Math.max(160, Math.round(short * 0.34));
+    const wmW = Math.max(130, Math.round(short * 0.24));
     const margin = Math.round(short * 0.025);
     const wmBuf = await sharp(logo).resize({ width: wmW }).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
     for (let i = 3; i < wmBuf.data.length; i += 4) wmBuf.data[i] = Math.round(wmBuf.data[i] * OPACITY);
