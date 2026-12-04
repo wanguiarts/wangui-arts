@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Nav } from "@/components/Nav";
 import { Contact } from "@/components/Contact";
+import { CookieSettingsLink, GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { site } from "@/data/site";
 // Self-hosted fonts (no request to Google at runtime or build time).
 // Headings: Abril Fatface. Body: Karla.
@@ -28,6 +29,8 @@ export const metadata: Metadata = {
     images: ["/works/uzi-05.jpg"],
     type: "website",
   },
+  metadataBase: new URL("https://www.wanguiarts.com"),
+  ...(site.googleSiteVerification ? { verification: { google: site.googleSiteVerification } } : {}),
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -37,8 +40,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Nav />
         <main>{children}</main>
         <Contact />
-        <footer className="footer">© {new Date().getFullYear()} {site.name}. All artwork is original.</footer>
+        <footer className="footer">© {new Date().getFullYear()} {site.name}. All artwork is original.
+          <CookieSettingsLink />
+        </footer>
         <Analytics />
+        <GoogleAnalytics />
       </body>
     </html>
   );
