@@ -14,7 +14,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { method } = await params;
   const m = methods.find((x) => x.id === method);
-  return m ? { title: m.title, description: m.description } : {};
+  return m
+    ? { title: m.title, description: m.description, alternates: { canonical: `/work/${m.id}` } }
+    : {};
 }
 
 export default async function MethodPage({ params }: Props) {

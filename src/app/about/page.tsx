@@ -6,6 +6,7 @@ import { bioFull, disciplines, site } from "@/data/site";
 export const metadata: Metadata = {
   title: "About",
   description: `About ${site.artist}, ${site.role}.`,
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

@@ -1,9 +1,14 @@
 import type { CSSProperties } from "react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { bioShort, exhibitions, methods, site } from "@/data/site";
 import { works } from "@/data/works";
 import { Pricing } from "@/components/Pricing";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   const hero = works.uzi[0];
