@@ -932,6 +932,13 @@ video {
   font-size: 0.9rem;
   border-top: 2px solid var(--umber);
 }
+.footer-credit {
+  margin-left: 0.75rem;
+}
+.footer-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
 .cookie-settings {
   margin-left: 0.75rem;
   background: none;
