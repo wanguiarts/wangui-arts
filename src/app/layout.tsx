@@ -41,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Contact />
         <footer className="footer">© {new Date().getFullYear()} {site.name}. All artwork is original.
+          <span className="footer-credit">Website by <a href="https://www.vumistudio.com/">Vumi Studio</a></span>
           <CookieSettingsLink />
         </footer>
         <Analytics />
